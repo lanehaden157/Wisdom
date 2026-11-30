@@ -974,5 +974,6 @@ window.Wisdom.cards = [
  {"id":971,"text":"Honesty is the absence\nof the intent to deceive","category":"quote","origin":"aa","tags":["aphorism","honesty","responsibility","trust","delusion","step-10"],"kw":"honest, lying, deceive, intent, truth, mistakes vs lies"},
  {"id":972,"text":"There is weariness in an abundance of things.","category":"quote","origin":"aa","tags":["aphorism","balance","serenity","expectations","gratitude","purpose"],"kw":"too much stuff, materialism, enough, simplicity, abundance, wearied, Ecclesiastes"},
  {"id":973,"text":"Seven days without a\nmeeting makes one weak.","category":"quote","origin":"aa","tags":["slogan","aphorism","humor","meetings","fellowship","relapse","action"],"kw":"week weak, pun, go to meetings, attendance, seven days"},
- {"id":974,"text":"The joy is in the loving, not in being loved","category":"quote","origin":"aa","tags":["aphorism","love","giving","service","relationships","purpose"],"kw":"joy, happiness, loving others, not being loved, selfless, give love"}
+ {"id":974,"text":"The joy is in the loving, not in being loved","category":"quote","origin":"aa","tags":["aphorism","love","giving","service","relationships","purpose"],"kw":"joy, happiness, loving others, not being loved, selfless, give love"},
+ {"id":975,"text":"I wanna be found just not found out","category":"quote","origin":"aa"}
 ];
