@@ -976,5 +976,6 @@ window.Wisdom.cards = [
  {"id":973,"text":"Seven days without a\nmeeting makes one weak.","category":"quote","origin":"aa","tags":["slogan","aphorism","humor","meetings","fellowship","relapse","action"],"kw":"week weak, pun, go to meetings, attendance, seven days"},
  {"id":974,"text":"The joy is in the loving, not in being loved","category":"quote","origin":"aa","tags":["aphorism","love","giving","service","relationships","purpose"],"kw":"joy, happiness, loving others, not being loved, selfless, give love"},
  {"id":975,"text":"I wanna be found just not found out","category":"quote","origin":"aa"},
- {"id":976,"text":"We publicize the work, not the individual","category":"quote","origin":"aa"}
+ {"id":976,"text":"We publicize the work, not the individual","category":"quote","origin":"aa"},
+ {"id":977,"text":"I was tuck on stupid and parked on dumb","category":"quote","origin":"aa"}
 ];
