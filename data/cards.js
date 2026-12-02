@@ -980,5 +980,5 @@ window.Wisdom.cards = [
  {"id":977,"text":"I was tuck on stupid and parked on dumb","category":"quote","origin":"aa"},
  {"id":978,"text":"A coward dies a thousand deaths but a brave man only one","category":"quote","origin":"aa"},
  {"id":979,"text":"Dont try to convince yourself, just adopt an attitude of cheerful curiosity","category":"quote","origin":"religious"},
- {"id":980,"text":"Only the simplest colors have names, and hardly any of the smells!","category":"quote","origin":"religious"}
+ {"id":980,"text":"Only the simplest colors have names, and hardly any of the smells! What is wordless isn’t necessarily vague.","category":"quote","origin":"religious"}
 ];
