@@ -981,5 +981,6 @@ window.Wisdom.cards = [
  {"id":978,"text":"A coward dies a thousand deaths but a brave man only one","category":"quote","origin":"aa"},
  {"id":979,"text":"Dont try to convince yourself, just adopt an attitude of cheerful curiosity","category":"quote","origin":"religious"},
  {"id":980,"text":"Only the simplest colors have names, and hardly any of the smells! What is wordless isn’t necessarily vague.","category":"quote","origin":"religious"},
- {"id":981,"text":"What would be a bribe if it came first, had better come last","category":"quote","origin":"religious"}
+ {"id":981,"text":"What would be a bribe if it came first, had better come last","category":"quote","origin":"religious"},
+ {"id":982,"text":"We must leave God to dress the wound and stop taking peeks under the bandage.","category":"quote","origin":"religious"}
 ];
