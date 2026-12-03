@@ -92,10 +92,6 @@ window.Wisdom.tags = {
    "label": "Process",
    "group": "Style"
   },
-  "prayer": {
-   "label": "Prayer",
-   "group": "Style"
-  },
   "slogan": {
    "label": "Slogan",
    "group": "Style"
@@ -296,7 +292,7 @@ window.Wisdom.tags = {
    "label": "Unity",
    "group": "Concept"
   },
-  "prayer-concept": {
+  "prayer": {
    "label": "Prayer",
    "group": "Concept"
   },
