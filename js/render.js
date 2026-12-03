@@ -10,17 +10,21 @@ window.Wisdom.UI = (function () {
   var facetOpen = {};
   var PAGE = 60, shown = PAGE, lastSig = "";   /* render a page at a time: ~900 cards at once froze phones */
 
-  /* card order: random (reshuffled each page load), oldest first, newest first */
+  /* card order: random (reshuffled each page load), oldest first, newest first, grouped by origin */
   var ORDER_KEY = "wisdom_order_v1", rank = {};
   function getOrder() {
     var o = W.util.lsGet(ORDER_KEY, "random");
-    return o === "oldest" || o === "newest" ? o : "random";
+    return o === "oldest" || o === "newest" || o === "origin" ? o : "random";
   }
   function setOrder(o) { W.util.lsSet(ORDER_KEY, o); renderAll(); }
   function ordered(cards) {
     var o = getOrder();
     if (o === "oldest") return cards;
     if (o === "newest") return cards.slice().reverse();
+    if (o === "origin") {   /* grouped AA, Religious, Misc, then unlabelled; newest first within each */
+      var pos = function (c) { var i = C.origins.indexOf(c.origin); return i === -1 ? C.origins.length : i; };
+      return cards.slice().sort(function (a, b) { return pos(a) - pos(b) || b.id - a.id; });
+    }
     return cards.slice().sort(function (a, b) {
       if (rank[a.id] == null) rank[a.id] = Math.random();
       if (rank[b.id] == null) rank[b.id] = Math.random();
