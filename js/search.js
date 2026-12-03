@@ -116,26 +116,53 @@ window.Wisdom.Search = (function () {
     return { hits: out, approx: approx };
   }
 
-  /* "more like this": shared tags (rare tags count more) + shared keywords */
-  function similar(target, cards, limit, tagLabel) {
-    var freq = {};
-    cards.forEach(function (c) { (c.tags || []).forEach(function (t) { freq[t] = (freq[t] || 0) + 1; }); });
-    var n = cards.length || 1;
+  /* "more like this". Scores a card against the target by:
+       - shared tags, rarer tags worth more (Steps tags a bit extra), then divided by
+         sqrt(the candidate's tag count) so a card with 9 tags doesn't win on volume
+       - shared hidden keywords and shared distinctive words from the text, rarer = more
+       - a small bonus for the same origin
+     A card needs a shared tag, or enough keyword/text overlap to stand on its own.
+     Ties go to the newer card. Each hit also lists what it shares so the UI can say why. */
+  var GROUP_BOOST = { Steps: 1.3 };
+  function similar(target, cards, limit, tagLabel, tagGroup) {
+    var n = cards.length || 1, tagFreq = {}, wordFreq = {};
+    function soft(c) {   /* stemmed keyword + text words, de-duplicated, stopwords dropped */
+      var o = {};
+      words((c.kw || "") + " " + c.text).forEach(function (w) { if (!STOP[w] && w.length > 2) o[stem(w)] = 1; });
+      return o;
+    }
+    var softOf = {};
+    cards.forEach(function (c) {
+      (c.tags || []).forEach(function (t) { tagFreq[t] = (tagFreq[t] || 0) + 1; });
+      var sw = softOf[c.id] = soft(c);
+      Object.keys(sw).forEach(function (w) { wordFreq[w] = (wordFreq[w] || 0) + 1; });
+    });
     var mine = {}; (target.tags || []).forEach(function (t) { mine[t] = 1; });
-    var myKw = {}; words(target.kw || "").forEach(function (w) { if (!STOP[w] && w.length > 2) myKw[stem(w)] = 1; });
+    var myWords = softOf[target.id] || soft(target);
     var out = [];
     cards.forEach(function (c) {
       if (c.id === target.id) return;
-      var s = 0, shared = 0;
-      (c.tags || []).forEach(function (t) { if (mine[t]) { s += Math.log(1 + n / freq[t]); shared++; } });
-      var seen = {};
-      words(c.kw || "").forEach(function (w) {
-        var st = stem(w);
-        if (myKw[st] && !seen[st]) { seen[st] = 1; s += 1.2; }
+      var tagScore = 0, sharedTags = [], wordScore = 0, sharedWords = [];
+      (c.tags || []).forEach(function (t) {
+        if (!mine[t]) return;
+        var g = tagGroup ? tagGroup(t) : null;
+        tagScore += Math.log(1 + n / tagFreq[t]) * (GROUP_BOOST[g] || 1);
+        sharedTags.push(t);
       });
-      if (s > 0 && shared > 0) out.push({ card: c, score: s });
+      var cw = softOf[c.id];
+      Object.keys(myWords).forEach(function (w) {
+        if (!cw[w] || wordFreq[w] > n * 0.08) return;   /* skip words that are everywhere */
+        wordScore += Math.log(1 + n / wordFreq[w]) * 0.3;
+        sharedWords.push(w);
+      });
+      if (!sharedTags.length && wordScore < 3) return;   /* too thin to call "like" */
+      var total = (tagScore + wordScore) / Math.sqrt(Math.max(1, (c.tags || []).length));
+      if (target.origin && c.origin === target.origin) total *= 1.1;
+      out.push({ card: c, score: total, shared: sharedTags, words: sharedWords });
     });
-    out.sort(function (a, b) { return b.score - a.score || a.card.id - b.card.id; });
+    out.sort(function (a, b) {
+      return Math.round(b.score * 100) - Math.round(a.score * 100) || b.card.id - a.card.id;   /* ties: newer first */
+    });
     return out.slice(0, limit || 12);
   }
 

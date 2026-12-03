@@ -475,3 +475,5 @@ details.picker-all[open] > summary::before { transform: rotate(90deg); }
   font-size: 1.05rem;
   font-weight: 500;
 }
+
+.why-like { margin-top: 8px; font-size: 12px; font-style: italic; color: var(--ink-soft); }

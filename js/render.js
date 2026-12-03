@@ -165,8 +165,15 @@ window.Wisdom.UI = (function () {
       simCard = Store.cards().filter(function (c) { return c.id === state.similarTo; })[0] || null;
       if (!simCard) state.similarTo = null;
     }
+    var why = {};   /* card id -> why it matched, shown under "more like this" results */
     if (simCard) {
-      filtered = [simCard].concat(W.Search.similar(simCard, Store.cards(), 12, tagLabel).map(function (h) { return h.card; }));
+      var tmap = Store.tagsMap().tags;
+      var tagGroup = function (slug) { return tmap[slug] ? tmap[slug].group : null; };
+      var sim = W.Search.similar(simCard, Store.cards(), 12, tagLabel, tagGroup);
+      sim.forEach(function (h) {
+        why[h.card.id] = h.shared.length ? h.shared.map(tagLabel).slice(0, 4).join(", ") : h.words.slice(0, 4).join(", ");
+      });
+      filtered = [simCard].concat(sim.map(function (h) { return h.card; }));
     } else if (q) {
       var r = W.Search.run(filtered, q, tagLabel);
       filtered = r.hits.map(function (h) { return h.card; });
@@ -221,6 +228,7 @@ window.Wisdom.UI = (function () {
       }
       card.appendChild(el("span", "id", cardNo(c.id)));
       card.appendChild(el("div", "quote", c.text));
+      if (why[c.id]) card.appendChild(el("div", "why-like", "shares: " + why[c.id]));
       var foot = el("div", "card-foot");
       var tags = el("div", "tags");
       if (c.tags.length) {
