@@ -975,13 +975,13 @@ window.Wisdom.cards = [
  {"id":972,"text":"There is weariness in an abundance of things.","category":"quote","origin":"aa","tags":["aphorism","balance","serenity","expectations","gratitude","purpose"],"kw":"too much stuff, materialism, enough, simplicity, abundance, wearied, Ecclesiastes"},
  {"id":973,"text":"Seven days without a\nmeeting makes one weak.","category":"quote","origin":"aa","tags":["slogan","aphorism","humor","meetings","fellowship","relapse","action"],"kw":"week weak, pun, go to meetings, attendance, seven days"},
  {"id":974,"text":"The joy is in the loving, not in being loved","category":"quote","origin":"aa","tags":["aphorism","love","giving","service","relationships","purpose"],"kw":"joy, happiness, loving others, not being loved, selfless, give love"},
- {"id":975,"text":"I wanna be found just not found out","category":"quote","origin":"religious"},
- {"id":976,"text":"We publicize the work, not the individual","category":"quote","origin":"aa"},
- {"id":977,"text":"I was tuck on stupid and parked on dumb","category":"quote","origin":"aa"},
- {"id":978,"text":"A coward dies a thousand deaths but a brave man only one","category":"quote","origin":"aa"},
- {"id":979,"text":"Dont try to convince yourself, just adopt an attitude of cheerful curiosity","category":"quote","origin":"religious"},
- {"id":980,"text":"Only the simplest colors have names, and hardly any of the smells! What is wordless isn’t necessarily vague.","category":"quote","origin":"religious"},
- {"id":981,"text":"What would be a bribe if it came first, had better come last","category":"quote","origin":"religious"},
- {"id":982,"text":"We must leave God to dress the wound and stop taking peeks under the bandage.","category":"quote","origin":"religious"},
- {"id":983,"text":"We should distrust states of mind which turn our attention to ourselves","category":"quote","origin":"religious"}
+ {"id":975,"text":"I wanna be found just not found out","category":"quote","origin":"religious","tags":["aphorism","humor","honesty","fear","guilt-and-shame"],"kw":"secrets, hiding, being found out, exposure, caught, discovery"},
+ {"id":976,"text":"We publicize the work, not the individual","category":"quote","origin":"aa","tags":["traditions","humility","service","unity","aphorism"],"kw":"anonymity, publicity, principles before personalities, attraction not promotion, ego"},
+ {"id":977,"text":"I was tuck on stupid and parked on dumb","category":"quote","origin":"aa","tags":["humor","aphorism","delusion","pride-ego","unmanageability"],"kw":"stuck on stupid, parked on dumb, foolish, insanity, bad decisions"},
+ {"id":978,"text":"A coward dies a thousand deaths but a brave man only one","category":"quote","origin":"aa","tags":["aphorism","courage","fear","step-04"],"kw":"coward, brave, courage, dying a thousand deaths, facing fear"},
+ {"id":979,"text":"Dont try to convince yourself, just adopt an attitude of cheerful curiosity","category":"quote","origin":"religious","tags":["open-mindedness","willingness","faith-doubt","god","step-02"],"kw":"cheerful curiosity, attitude, don't force belief, agnostic, try it on"},
+ {"id":980,"text":"Only the simplest colors have names, and hardly any of the smells! What is wordless isn’t necessarily vague.","category":"quote","origin":"religious","tags":["passage","spiritual-experience","meditation","god","present-moment"],"kw":"wordless, colors, smells, ineffable, names, vague, experience beyond words"},
+ {"id":981,"text":"What would be a bribe if it came first, had better come last","category":"quote","origin":"religious","tags":["paradox","aphorism","gratitude","giving","faith-doubt"],"kw":"bribe, reward, order, first and last, motive, thanks before or after"},
+ {"id":982,"text":"We must leave God to dress the wound and stop taking peeks under the bandage.","category":"quote","origin":"religious","tags":["surrender","letting-go","step-03","god","faith-doubt"],"kw":"wound, bandage, peeking, leave it to God, healing, trust, hands off"},
+ {"id":983,"text":"We should distrust states of mind which turn our attention to ourselves","category":"quote","origin":"religious","tags":["pride-ego","self-will","meditation","aphorism","humility"],"kw":"self-obsession, introspection, states of mind, navel-gazing, attention on self, distrust"}
 ];
