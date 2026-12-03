@@ -244,8 +244,7 @@ window.Wisdom.Modals = (function () {
       segmented($("cfgOrder"), [
         { value: "random", label: "Random" },
         { value: "oldest", label: "Oldest first" },
-        { value: "newest", label: "Newest first" },
-        { value: "origin", label: "By origin" }
+        { value: "newest", label: "Newest first" }
       ], W.UI.getOrder(), function (v) { W.UI.setOrder(v); });
       W.Dialog.show(sm, { onClose: closeSettings });
     }
