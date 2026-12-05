@@ -985,5 +985,6 @@ window.Wisdom.cards = [
  {"id":982,"text":"We must leave God to dress the wound and stop taking peeks under the bandage.","category":"quote","origin":"religious","tags":["surrender","letting-go","step-03","god","faith-doubt"],"kw":"wound, bandage, peeking, leave it to God, healing, trust, hands off"},
  {"id":983,"text":"We should distrust states of mind which turn our attention to ourselves","category":"quote","origin":"religious","tags":["pride-ego","self-will","meditation","aphorism","humility"],"kw":"self-obsession, introspection, states of mind, navel-gazing, attention on self, distrust"},
  {"id":984,"text":"Obedience is the key to all doors","category":"quote","origin":"religious"},
- {"id":985,"text":"The time for speaking seldom arrives, the time for being never departs","category":"quote","origin":"religious"}
+ {"id":985,"text":"The time for speaking seldom arrives, the time for being never departs","category":"quote","origin":"religious"},
+ {"id":986,"text":"I gotta full time God","category":"quote","origin":"aa"}
 ];
