@@ -986,5 +986,6 @@ window.Wisdom.cards = [
  {"id":983,"text":"We should distrust states of mind which turn our attention to ourselves","category":"quote","origin":"religious","tags":["pride-ego","self-will","meditation","aphorism","humility"],"kw":"self-obsession, introspection, states of mind, navel-gazing, attention on self, distrust"},
  {"id":984,"text":"Obedience is the key to all doors","category":"quote","origin":"religious"},
  {"id":985,"text":"The time for speaking seldom arrives, the time for being never departs","category":"quote","origin":"religious"},
- {"id":986,"text":"I gotta full time God","category":"quote","origin":"aa"}
+ {"id":986,"text":"I gotta full time God","category":"quote","origin":"aa"},
+ {"id":987,"text":"Now this is the Law of the Jungle — as old and as true as the sky;\nAnd the Wolf that shall keep it may prosper, but the Wolf that shall break it must die. \nAs the creeper that girdles the tree-trunk the Law runneth forward and back —\nFor the strength of the Pack is the Wolf, and the strength of the Wolf is the Pack.","category":"poem","origin":"misc"}
 ];
