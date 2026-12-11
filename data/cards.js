@@ -987,5 +987,7 @@ window.Wisdom.cards = [
  {"id":985,"text":"The time for speaking seldom arrives, the time for being never departs","category":"quote","origin":"religious"},
  {"id":986,"text":"I gotta full time God","category":"quote","origin":"aa"},
  {"id":987,"text":"Now this is the Law of the Jungle — as old and as true as the sky;\nAnd the Wolf that shall keep it may prosper, but the Wolf that shall break it must die. \nAs the creeper that girdles the tree-trunk the Law runneth forward and back —\nFor the strength of the Pack is the Wolf, and the strength of the Wolf is the Pack.","category":"poem","origin":"misc"},
- {"id":988,"text":"Truth with solution is kind. Truth without solution is cruel.","category":"quote","origin":"aa"}
+ {"id":988,"text":"Truth with solution is kind. Truth without solution is cruel.","category":"quote","origin":"aa"},
+ {"id":989,"text":"Try to think God’s thoughts after him","category":"quote","origin":"aa"},
+ {"id":990,"text":"I can't do His will my way.","category":"quote","origin":"aa"}
 ];
