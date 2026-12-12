@@ -990,5 +990,6 @@ window.Wisdom.cards = [
  {"id":988,"text":"Truth with solution is kind. Truth without solution is cruel.","category":"quote","origin":"aa"},
  {"id":989,"text":"Try to think God’s thoughts after him","category":"quote","origin":"aa"},
  {"id":990,"text":"I can't do His will my way.","category":"quote","origin":"aa"},
- {"id":991,"text":"H O P E - Help Open People's Eyes","category":"quote","origin":"aa"}
+ {"id":991,"text":"H O P E - Help Open People's Eyes","category":"quote","origin":"aa"},
+ {"id":992,"text":"Don't waste the pain","category":"quote","origin":"aa"}
 ];
