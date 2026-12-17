@@ -994,5 +994,6 @@ window.Wisdom.cards = [
  {"id":992,"text":"Don't waste the pain","category":"quote","origin":"aa"},
  {"id":993,"text":"I get what what you’re saying, but my case is different","category":"quote","origin":"aa"},
  {"id":994,"text":"Pride without gratitude is arrogance","category":"quote","origin":"aa"},
- {"id":995,"text":"Not every day is a party, not every meal is a banquet","category":"quote","origin":"aa"}
+ {"id":995,"text":"Not every day is a party, not every meal is a banquet","category":"quote","origin":"aa"},
+ {"id":996,"text":"Life is happening for me not to me","category":"quote","origin":"aa"}
 ];
