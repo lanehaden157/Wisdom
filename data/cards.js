@@ -996,5 +996,6 @@ window.Wisdom.cards = [
  {"id":994,"text":"Pride without gratitude is arrogance","category":"quote","origin":"aa"},
  {"id":995,"text":"Not every day is a party, not every meal is a banquet","category":"quote","origin":"aa"},
  {"id":996,"text":"Life is happening for me not to me","category":"quote","origin":"aa"},
- {"id":997,"text":"A thinking mind is a wonderful servant or a terrible master","category":"quote","origin":"aa"}
+ {"id":997,"text":"A thinking mind is a wonderful servant or a terrible master","category":"quote","origin":"aa"},
+ {"id":998,"text":"Im the kid that flops on the floor at the grocery store","category":"quote","origin":"aa"}
 ];
